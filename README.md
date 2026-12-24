@@ -2,9 +2,11 @@
 
 Live at <https://mcgeehenry.com>
 
-Since November 2, 2026 this site is AI-HUB, Henry's project hub in its demo mode: a landing page, the channel grid with a walkthrough for each project, then About me, Video, AI fluency, Leadership and Get in touch.
+The home page is the redesigned single page: a landing screen with the career timeline, the AI-HUB list of apps (each opens for details, documents and a demo), then About me, Leadership and Get in touch. It lives in this repo and is edited here: `public/index.html`, with its images in `public/img/` and the document viewers in `public/brd/`, `public/crm-specs/` and `public/crm-brd/`.
 
-The page is built in the [AI-Hub-channels](https://github.com/HenryDMcGee/AI-Hub-channels) repo. Edit it there, not here: `public/` is generated and overwritten on every deploy.
+The demo apps under `public/demo/` still come from the [AI-Hub-channels](https://github.com/HenryDMcGee/AI-Hub-channels) repo. Its deploy script also copies the hub's own `index.html` into `public/`, so running it as it stands puts the previous AI-HUB home page back. Until the script is changed to leave `index.html` alone, restore the home page after a hub deploy (`git checkout <commit> -- public/index.html`).
+
+The home page no longer sends visit events to `/api/t`, so `/insights` only shows visits from before the redesign.
 
 ## Deploying
 
