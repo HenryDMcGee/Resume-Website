@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 232 140" preserveAspectRatio="xMidYMid slice"><defs>
+          <filter id="st-grain" x="0" y="0" width="100%" height="100%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7" stitchTiles="stitch"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0.36  0 0 0 0 0.27  0 0 0 0 0.12  0 0 0 0.55 0"/>
+          </filter>
+          <filter id="st-ripple" x="-10%" y="-10%" width="120%" height="120%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.012 0.05" numOctaves="2" seed="3"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.96  0 0 0 0 0.84  0 0 0 0.9 -0.3"/>
+          </filter>
+          <filter id="st-soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+          <radialGradient id="st-vig" cx="50%" cy="45%" r="75%"><stop offset="0.55" stop-color="#0A323C" stop-opacity="0"/><stop offset="1" stop-color="#062028" stop-opacity="0.55"/></radialGradient>
+          
+          <clipPath id="st-clip"><rect x="28" y="24" width="180" height="96"><animate attributeName="width" values="180;180;180;0;0;180;180" keyTimes="0;0.6;0.68;0.681;0.72;0.9;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+        </defs>
+        
+        <rect width="232" height="140" fill="#d6bf8f"/>
+        <rect width="232" height="140" filter="url(#st-ripple)" opacity="0.7"/>
+        <rect width="232" height="140" filter="url(#st-grain)" opacity="0.45"/>
+        
+        <g clip-path="url(#st-clip)">
+          <g transform="rotate(-2 116 76)" font-family="Kalam, 'Comic Sans MS', cursive" font-weight="700" font-size="66" text-anchor="middle">
+            <animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.6;0.68;0.72;0.721;1" dur="12s" repeatCount="indefinite"/>
+            <text x="118" y="94" fill="#fff4d6" opacity="0.75">STARR</text>
+            <text x="115" y="90" fill="#5a401c" opacity="0.45">STARR</text>
+            <text x="116" y="92" fill="#a8895a">STARR</text>
+          </g>
+        </g>
+        
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.72;0.73;0.89;0.91;1" dur="12s" repeatCount="indefinite"/>
+          <circle cy="78" r="5" fill="none" stroke="#fff4d6" stroke-width="1.5" opacity="0.8"><animate attributeName="cx" values="30;30;206;206" keyTimes="0;0.72;0.9;1" dur="12s" repeatCount="indefinite"/></circle>
+          <circle cy="78" r="2" fill="#8c7a57"><animate attributeName="cx" values="30;30;206;206" keyTimes="0;0.72;0.9;1" dur="12s" repeatCount="indefinite"/></circle>
+        </g>
+        
+        <path d="M184 112c-6 0-10-4-10-9 0-6 5-10 11-10s11 4 11 10c0 5-5 9-12 9z" fill="#ecdbb2" stroke="#a8895a" stroke-width="1"/>
+        <path d="M174 103l10-10M185 93l0 19M196 103l-10-10" stroke="#a8895a" stroke-width="0.8" opacity="0.7"/>
+        <ellipse cx="40" cy="118" rx="9" ry="5" fill="#8fa5a8" opacity="0.8"/>
+        
+        <rect width="232" height="140" fill="#3caab9" opacity="0.26" style="mix-blend-mode: multiply"/>
+        <g filter="url(#st-soft)" style="mix-blend-mode: soft-light" opacity="0.9">
+          <animateTransform attributeName="transform" type="translate" values="0 0;-10 6;0 0" dur="14s" repeatCount="indefinite"/>
+          <g fill="#ffffff">
+            <ellipse cx="30" cy="16" rx="26" ry="8"/><ellipse cx="96" cy="10" rx="34" ry="9"/><ellipse cx="170" cy="20" rx="30" ry="8"/>
+            <ellipse cx="60" cy="48" rx="30" ry="8"/><ellipse cx="140" cy="54" rx="36" ry="9"/><ellipse cx="214" cy="44" rx="24" ry="7"/>
+            <ellipse cx="24" cy="86" rx="28" ry="8"/><ellipse cx="104" cy="96" rx="30" ry="8"/><ellipse cx="188" cy="84" rx="32" ry="8"/>
+            <ellipse cx="70" cy="128" rx="30" ry="8"/><ellipse cx="160" cy="124" rx="34" ry="8"/>
+          </g>
+        </g>
+        <g filter="url(#st-soft)" style="mix-blend-mode: soft-light" opacity="0.7">
+          <animateTransform attributeName="transform" type="translate" values="0 0;9 -6;0 0" dur="11s" repeatCount="indefinite"/>
+          <g fill="#ffffff">
+            <ellipse cx="56" cy="30" rx="24" ry="6"/><ellipse cx="130" cy="34" rx="22" ry="6"/><ellipse cx="200" cy="60" rx="26" ry="6"/>
+            <ellipse cx="40" cy="66" rx="24" ry="6"/><ellipse cx="150" cy="78" rx="22" ry="6"/><ellipse cx="90" cy="112" rx="26" ry="6"/>
+          </g>
+        </g>
+        <rect width="232" height="140" fill="url(#st-vig)"/></svg>

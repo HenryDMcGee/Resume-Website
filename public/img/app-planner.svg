@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 232 140" preserveAspectRatio="xMidYMid slice"><defs>
+          <linearGradient id="cp-parch" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9D9B0"/><stop offset="1" stop-color="#C9B386"/></linearGradient>
+          <radialGradient id="cp-lamp" cx="82%" cy="18%" r="70%"><stop offset="0" stop-color="#FFD36E" stop-opacity="0.45"/><stop offset="1" stop-color="#FFD36E" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="232" height="140" fill="#1A1410"/>
+        <path d="M22 26q12-10 24-2t26 2 26-2 26 2 26-2 26 2 22-4l6 104q-12 10-24 2t-26-2-26 2-26-2-26 2-26-2-22 4z" fill="url(#cp-parch)"/>
+        <path d="M44 100C70 92 68 66 96 64s40 18 66 10 28-28 44-24" fill="none" stroke="#7A4A2A" stroke-width="2" stroke-dasharray="4 4"/>
+        <g fill="#C2502A"><circle cx="44" cy="100" r="4"/><circle cx="96" cy="64" r="4"/><circle cx="162" cy="74" r="4"/></g>
+        <path d="M206 50l-5 10h10z" fill="#C2502A"/>
+        <g transform="translate(190,104)" stroke="#7A4A2A" stroke-width="1" fill="none"><circle r="10"/><path d="M0-12V12M-12 0H12"/><path d="M0-10L3 0 0 10-3 0z" fill="#7A4A2A"><animateTransform attributeName="transform" type="rotate" values="0;-8;6;0" dur="6s" repeatCount="indefinite"/></path></g>
+        <rect width="232" height="140" fill="url(#cp-lamp)"/>
+        <rect width="232" height="140" fill="#0B1120" opacity="0.28"/>
+        
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.64;0.68;0.9;0.94;1" dur="14s" repeatCount="indefinite"/>
+          <rect width="232" height="140" fill="url(#cp-parch)"/>
+          <text x="116" y="9" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6.5" letter-spacing="1.2" fill="#A8322B">SYNCING SOURCES</text>
+          <path d="M60 30C72 30 72 16.0 84 16.0" fill="none" stroke="#7A4A2A" stroke-width="0.9" stroke-dasharray="2 2"/>
+          <path d="M60 30C72 30 72 30.4 84 30.4" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M60 30C72 30 72 44.8 84 44.8" fill="none" stroke="#7A4A2A" stroke-width="0.9" stroke-dasharray="2 2"/>
+          <path d="M60 68C72 68 72 16.0 84 16.0" fill="none" stroke="#7A4A2A" stroke-width="0.9" stroke-dasharray="2 2"/>
+          <path d="M60 68C72 68 72 44.8 84 44.8" fill="none" stroke="#7A4A2A" stroke-width="0.9" stroke-dasharray="2 2"/>
+          <path d="M60 68C72 68 72 59.2 84 59.2" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M60 68C72 68 72 73.6 84 73.6" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M60 68C72 68 72 88.0 84 88.0" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M60 106C72 106 72 102.4 84 102.4" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M150 16.0H160" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M150 30.4H160" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M150 44.8H160" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M150 59.2H160" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M150 73.6H160" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M150 88.0H160" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M150 102.4H160" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M150 116.8H160" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M160 16.0V116.8" fill="none" stroke="#7A4A2A" stroke-width="0.9"/>
+          <path d="M160 68.0H176" fill="none" stroke="#7A4A2A" stroke-width="1.2"/>
+          <path d="M172 65.0l4 3-4 3z" fill="#7A4A2A"/>
+          <rect x="6" y="21.0" width="54" height="18" rx="4" fill="#5A3E26"/><text x="33.0" y="32.4" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6.4" fill="#F6ECD4">Bidding platform</text>
+          <rect x="6" y="59.0" width="54" height="18" rx="4" fill="#5A3E26"/><text x="33.0" y="70.4" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6.4" fill="#F6ECD4">Bidding Excel</text>
+          <rect x="6" y="97.0" width="54" height="18" rx="4" fill="#5A3E26"/><text x="33.0" y="108.4" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6.4" fill="#F6ECD4">Ratings site</text>
+          <rect x="84" y="10.5" width="66" height="11" rx="3" fill="#FBF4E3" stroke="#C9B386" stroke-width="0.8" stroke-dasharray="2 1.5"/><text x="88" y="18.2" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6" fill="#3A2A14">Course schedule</text>
+          <rect x="84" y="24.9" width="66" height="11" rx="3" fill="#FBF4E3" stroke="#C9B386" stroke-width="0.8" stroke-dasharray="2 1.5"/><text x="88" y="32.6" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6" fill="#3A2A14">Registration list</text>
+          <rect x="84" y="39.3" width="66" height="11" rx="3" fill="#FBF4E3" stroke="#C9B386" stroke-width="0.8" stroke-dasharray="2 1.5"/><text x="88" y="47.0" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6" fill="#3A2A14">University catalog</text>
+          <rect x="84" y="53.7" width="66" height="11" rx="3" fill="#FBF4E3" stroke="#C9B386" stroke-width="0.8" stroke-dasharray="2 1.5"/><text x="88" y="61.400000000000006" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6" fill="#3A2A14">Spring '24 bids</text>
+          <rect x="84" y="68.1" width="66" height="11" rx="3" fill="#FBF4E3" stroke="#C9B386" stroke-width="0.8" stroke-dasharray="2 1.5"/><text x="88" y="75.8" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6" fill="#3A2A14">Spring '25 bids</text>
+          <rect x="84" y="82.5" width="66" height="11" rx="3" fill="#FBF4E3" stroke="#C9B386" stroke-width="0.8" stroke-dasharray="2 1.5"/><text x="88" y="90.2" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6" fill="#3A2A14">Fall '24 bids</text>
+          <rect x="84" y="96.9" width="66" height="11" rx="3" fill="#FBF4E3" stroke="#C9B386" stroke-width="0.8" stroke-dasharray="2 1.5"/><text x="88" y="104.60000000000001" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6" fill="#3A2A14">Professor ratings</text>
+          <rect x="84" y="111.3" width="66" height="11" rx="3" fill="#FBF4E3" stroke="#C9B386" stroke-width="0.8" stroke-dasharray="2 1.5"/><text x="88" y="119.0" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6" fill="#3A2A14">Concentration rules</text>
+          <rect x="176" y="48" width="50" height="40" rx="7" fill="#A8322B"/><text x="201.0" y="64" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6.6" fill="#FBF4E3">The Codex</text><text x="201.0" y="72" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="6.6" fill="#FBF4E3">of Courses</text><text x="201.0" y="81" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-weight="700" font-size="5.2" fill="#F6CFC9">one planner</text>
+          <circle r="1.8" fill="#A8322B"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" path="M60 30C72 30 72 16.0 84 16.0"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="0.00s" repeatCount="indefinite"/></circle>
+          
+          <circle r="1.8" fill="#A8322B"><animateMotion dur="1.6s" begin="0.94s" repeatCount="indefinite" path="M60 30C72 30 72 44.8 84 44.8"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="0.94s" repeatCount="indefinite"/></circle>
+          
+          <circle r="1.8" fill="#A8322B"><animateMotion dur="1.6s" begin="1.88s" repeatCount="indefinite" path="M60 68C72 68 72 44.8 84 44.8"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="1.88s" repeatCount="indefinite"/></circle>
+          
+          <circle r="1.8" fill="#A8322B"><animateMotion dur="1.6s" begin="2.82s" repeatCount="indefinite" path="M60 68C72 68 72 73.6 84 73.6"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="2.82s" repeatCount="indefinite"/></circle>
+          
+          <circle r="1.8" fill="#A8322B"><animateMotion dur="1.6s" begin="0.56s" repeatCount="indefinite" path="M60 106C72 106 72 102.4 84 102.4"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="0.56s" repeatCount="indefinite"/></circle>
+          
+          
+          
+          
+          
+          
+          
+          
+          <rect x="176" y="48" width="50" height="40" rx="7" fill="none" stroke="#FFD36E" stroke-width="1.5" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="1.6s" repeatCount="indefinite"/></rect>
+          <rect width="232" height="140" fill="#0B1120" opacity="0.22"/>
+        </g></svg>
